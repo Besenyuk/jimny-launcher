@@ -1,7 +1,7 @@
 {
- "code": 26,
- "name": "1.25",
- "apk": "JimnyLauncher-1.25.apk",
- "sha256": "94ca81279037444dce60bb61059fbec06f56c95b63ba731004cde8bce600362a",
- "notes": "Wi-Fi тепер в окремій плашці під погодою."
+ "code": 27,
+ "name": "1.26",
+ "apk": "JimnyLauncher-1.26.apk",
+ "sha256": "1ce4f1f08145472cd2ae69166ab3bba08068cc3c8da4c7f436d21975a4abac6b",
+ "notes": "Повернулися кнопки «Карта» і «Навігація», «Карта й музика» прибрана."
 }
