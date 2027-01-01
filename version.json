@@ -1,7 +1,7 @@
 {
- "code": 35,
- "name": "1.34",
- "apk": "JimnyLauncher-1.34.apk",
- "sha256": "be1fb9bd7fabb51045f076f5dc3740b5a3f9cde12f21cffb967d6ec25c194f2a",
- "notes": "Авто стоїть нижче. Коли воно зупинилось, чоловік виходить, а коли рушає, сідає назад."
+ "code": 36,
+ "name": "1.35",
+ "apk": "JimnyLauncher-1.35.apk",
+ "sha256": "f91e7fefee1e5c80343acf8db5fe555b5f16eb93be2209ef64199110313aa11b",
+ "notes": "Нові шпалери: північне сяйво. Нові срібні диски."
 }
