@@ -1,7 +1,7 @@
 {
- "code": 45,
- "name": "1.44",
- "apk": "JimnyLauncher-1.44.apk",
- "sha256": "1e8236a2a264403fa3fcb349f84525f48fc51c83227169768fefa2c4fd6f2a82",
- "notes": "Новий персонаж у вікні «Хто за кермом?»: Ren4ik."
+ "code": 46,
+ "name": "1.45",
+ "apk": "JimnyLauncher-1.45.apk",
+ "sha256": "b0df8f0cd4b4fddab4ff8c02f4cd551e0af6664ed3bd6929a2a1c555df5b6c1d",
+ "notes": "За кермом тепер великі усміхнені голови. Ren4ik тепер Реньчик, а під іменами смішні підписи про водіння."
 }
