@@ -1,7 +1,7 @@
 {
- "code": 44,
- "name": "1.43",
- "apk": "JimnyLauncher-1.43.apk",
- "sha256": "33337cf3902bc4caf34c5dcac2ffdf03d93779ec3460c19f9a2bc123fff68010",
- "notes": "John Wick із собакою і Samurai перемальовані ближче до фото. Картки персонажів удвічі менші, у вікні вистачить місця на шістьох."
+ "code": 45,
+ "name": "1.44",
+ "apk": "JimnyLauncher-1.44.apk",
+ "sha256": "1e8236a2a264403fa3fcb349f84525f48fc51c83227169768fefa2c4fd6f2a82",
+ "notes": "Новий персонаж у вікні «Хто за кермом?»: Ren4ik."
 }
